@@ -1,0 +1,180 @@
+charming-treasures
+
+index.html
+about.html
+shop.html
+contact.html
+style.css
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #faf7f2;
+  color: #4a3f35;
+}
+
+header {
+  background-color: #e8dccf;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2em;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #4a3f35;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+button {
+  background-color: #c8a97e;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+button:hover {
+  background-color: #b08d64;
+}
+
+footer {
+  background-color: #e8dccf;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Charming Treasures</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Charming Treasures</h1>
+  <p>Faith-inspired gifts made with love</p>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="shop.html">Shop</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h2>Welcome</h2>
+  <p>
+    At Charming Treasures, we create meaningful, faith-based gifts that uplift,
+    encourage and inspire.
+  </p>
+
+  <p>
+    “Commit your work to the Lord, and your plans will be established.”  
+    <br><strong>Proverbs 16:3</strong>
+  </p>
+
+  <a href="shop.html"><button>Shop Our Products</button></a>
+</div>
+
+<footer>
+  © 2026 Charming Treasures | WhatsApp: 084 549 5848
+</footer>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>About | Charming Treasures</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>About Charming Treasures</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="shop.html">Shop</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+  <p>
+    Charming Treasures was created with a heart for faith, creativity, and
+    meaningful gifting. Every item is thoughtfully made to bring encouragement
+    and joy.
+  </p>
+
+  <p>
+    We believe business can glorify God through honesty, care, and love.
+  </p>
+</div>
+
+<footer>
+  © 2026 Charming Treasures
+</footer>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Contact | Charming Treasures</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Contact Us</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="shop.html">Shop</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+  <p>
+    📱 WhatsApp us directly for orders or questions:
+  </p>
+
+  <a href="https://wa.me/27845495848">
+    <button>Message Us on WhatsApp</button>
+  </a>
+</div>
+
+<footer>
+  © 2026 Charming Treasures
+</footer>
+
+</body>
+</html>
